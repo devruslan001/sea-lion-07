@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sea Lion 07 — concept</title>
+  <meta name="description" content="Concept landing page for the BYD Sea Lion 07 electric SUV. Portfolio project, not affiliated with BYD.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="brand" href="#top">SEA LION 07</a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul class="site-nav__list">
+          <li><a href="#design">Design</a></li>
+          <li><a href="#interior">Interior</a></li>
+          <li><a href="#performance">Performance</a></li>
+          <li><a href="#specs">Specs</a></li>
+          <li><a href="#order">Order</a></li>
+        </ul>
+        <a class="btn btn--primary site-nav__cta-mobile" href="#order">Order now</a>
+      </nav>
+
+      <a class="btn btn--primary site-header__cta" href="#order">Order now</a>
+
+      <button class="burger" type="button" aria-controls="site-nav" aria-expanded="false" data-burger>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="visually-hidden" data-burger-label>Open menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. HERO — step 3 -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+
+      <!-- Big wordmark behind the car -->
+      <h1 class="hero__wordmark" id="hero-title">SEA LION<span class="visually-hidden"> 07 — electric performance SUV</span></h1>
+
+      <!-- Gallery: reusable component, see initGallery() in main.js -->
+      <div class="gallery hero__gallery" data-gallery data-gallery-keys="global"
+           aria-roledescription="carousel" aria-label="Exterior views">
+        <div class="gallery__stage hero__stage" data-gallery-stage>
+          <div class="hero__drift">
+            <figure class="gallery__slide is-active" data-gallery-slide>
+              <img src="Images/Exterior/01-front-34.webp" width="1344" height="756"
+                   alt="Grey Sea Lion 07 seen from the front three-quarter angle in a dark studio"
+                   fetchpriority="high" decoding="async">
+            </figure>
+            <figure class="gallery__slide" data-gallery-slide>
+              <img src="Images/Exterior/02-side.webp" width="1344" height="756"
+                   alt="Side profile of the grey Sea Lion 07 showing the sloping fastback roofline"
+                   decoding="async">
+            </figure>
+            <figure class="gallery__slide" data-gallery-slide>
+              <img src="Images/Exterior/03-rear-34.webp" width="1344" height="756"
+                   alt="Rear three-quarter view of the grey Sea Lion 07 with full-width tail lights"
+                   decoding="async">
+            </figure>
+            <figure class="gallery__slide" data-gallery-slide>
+              <img src="Images/Exterior/04-front.webp" width="1344" height="756"
+                   alt="Head-on view of the grey Sea Lion 07 with its X-shaped front and slim headlights"
+                   decoding="async">
+            </figure>
+          </div>
+        </div>
+
+        <div class="gallery__controls">
+          <button class="gallery__arrow gallery__arrow--prev" type="button" data-gallery-prev aria-label="Previous view">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+          <div class="gallery__dots" data-gallery-dots></div>
+          <button class="gallery__arrow gallery__arrow--next" type="button" data-gallery-next aria-label="Next view">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="container hero__bottom">
+        <div class="hero__intro">
+          <p class="hero__lead">Electric performance SUV</p>
+          <a class="btn btn--outline" href="#specs">Compare specs <span aria-hidden="true">→</span></a>
+        </div>
+        <p class="hero__claim">Ocean aesthetics.<br><span class="hero__claim-accent">Electric soul.</span></p>
+      </div>
+    </section>
+
+    <!-- 2. KEY FIGURES — step 4 -->
+    <section class="figures" aria-label="Key figures">
+      <div class="container" data-reveal>
+        <dl class="figures__list">
+          <div class="figures__item">
+            <dt class="figures__label">0–100 km/h</dt>
+            <dd class="figures__value">
+              <span class="visually-hidden">4.5 seconds</span>
+              <span aria-hidden="true"><span data-count="4.5" data-decimals="1">4.5</span><span class="figures__unit">s</span></span>
+            </dd>
+          </div>
+          <div class="figures__item">
+            <dt class="figures__label">max power (AWD)</dt>
+            <dd class="figures__value">
+              <span class="visually-hidden">390 kilowatts</span>
+              <span aria-hidden="true"><span data-count="390">390</span><span class="figures__unit">kW</span></span>
+            </dd>
+          </div>
+          <div class="figures__item">
+            <dt class="figures__label">battery</dt>
+            <dd class="figures__value">
+              <span class="visually-hidden">82.5 kilowatt-hours</span>
+              <span aria-hidden="true"><span data-count="82.5" data-decimals="1">82.5</span><span class="figures__unit">kWh</span></span>
+            </dd>
+          </div>
+          <div class="figures__item">
+            <dt class="figures__label">top speed</dt>
+            <dd class="figures__value">
+              <span class="visually-hidden">215 kilometres per hour</span>
+              <span aria-hidden="true"><span data-count="215">215</span><span class="figures__unit">km/h</span></span>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 3. DESIGN -->
+    <section class="section design" id="design" aria-labelledby="design-title">
+      <div class="container">
+
+        <div class="grid design__row" data-reveal>
+          <div class="design__text">
+            <p class="eyebrow">Design</p>
+            <h2 class="section-title" id="design-title">Ocean X face</h2>
+            <p class="design__copy">Two sharp creases run from the headlights down into the lower intake and form a single X across the nose. A low bonnet and a fastback roof that falls all the way to the tailgate give the SUV the stance of a coupé.</p>
+          </div>
+          <figure class="design__media">
+            <img src="Images/Exterior/04-front.webp" width="1344" height="756"
+                 alt="Front of the grey Sea Lion 07: X-shaped creases, slim headlights and a low bonnet"
+                 loading="lazy" decoding="async">
+          </figure>
+        </div>
+
+        <div class="grid design__row design__row--reverse" data-reveal>
+          <figure class="design__media design__media--rear">
+            <img src="Images/Exterior/03-rear-34.webp" width="1344" height="756"
+                 alt="Rear of the grey Sea Lion 07 with a light bar across the tailgate ending in drop-shaped lamps"
+                 loading="lazy" decoding="async">
+          </figure>
+          <div class="design__text">
+            <p class="eyebrow">Rear</p>
+            <h3 class="design__subtitle">Lights shaped like a drop</h3>
+            <p class="design__copy">A thin light bar crosses the tailgate and ends in two drop-shaped lamps. From behind, the car reads wide and planted.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. INTERIOR — same gallery component as the hero -->
+    <section class="section section--alt" id="interior" aria-labelledby="interior-title">
+      <div class="container">
+
+        <div class="grid section-head" data-reveal>
+          <div class="section-head__title">
+            <p class="eyebrow">Interior</p>
+            <h2 class="section-title" id="interior-title">Quiet, dark, quilted</h2>
+          </div>
+          <p class="section-head__text">Diamond-stitched seats, a slim driver display and a floating centre screen. A panoramic glass roof keeps the rear row bright.</p>
+        </div>
+
+        <div class="gallery interior__gallery" data-gallery data-reveal
+             aria-roledescription="carousel" aria-label="Interior views">
+          <div class="gallery__stage interior__stage" data-gallery-stage>
+            <figure class="gallery__slide is-active" data-gallery-slide data-caption="Driver cockpit">
+              <img src="Images/Interior/01-cockpit.webp" width="1344" height="756"
+                   alt="Dashboard with a wide driver display, a floating centre touchscreen and a two-spoke steering wheel"
+                   loading="lazy" decoding="async">
+            </figure>
+            <figure class="gallery__slide" data-gallery-slide data-caption="Front seats">
+              <img src="Images/Interior/02-front-seats.webp" width="1344" height="756"
+                   alt="Black front sport seats with diamond quilting, seen through the open driver door"
+                   loading="lazy" decoding="async">
+            </figure>
+            <figure class="gallery__slide" data-gallery-slide data-caption="Rear space">
+              <img src="Images/Interior/03-rear-seats.webp" width="1344" height="756"
+                   alt="Quilted rear bench with a fold-down armrest under a panoramic glass roof"
+                   loading="lazy" decoding="async">
+            </figure>
+          </div>
+
+          <div class="interior__bar">
+            <p class="interior__caption" data-gallery-caption aria-live="polite">Driver cockpit</p>
+            <div class="gallery__controls">
+              <button class="gallery__arrow" type="button" data-gallery-prev aria-label="Previous interior view">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              </button>
+              <div class="gallery__dots" data-gallery-dots></div>
+              <button class="gallery__arrow" type="button" data-gallery-next aria-label="Next interior view">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. PERFORMANCE -->
+    <section class="section" id="performance" aria-labelledby="performance-title">
+      <div class="container">
+
+        <div class="grid section-head" data-reveal>
+          <div class="section-head__title">
+            <p class="eyebrow">Performance &amp; technology</p>
+            <h2 class="section-title" id="performance-title">Under the floor</h2>
+          </div>
+          <p class="section-head__text">The parts you never see decide how the car feels on the road.</p>
+        </div>
+
+        <ol class="tech" data-reveal>
+          <li class="tech__item">
+            <span class="tech__num" aria-hidden="true">01</span>
+            <h3 class="tech__title">e-Platform 3.0 Evo</h3>
+            <p class="tech__text">A dedicated electric platform built around one compact drive unit. It keeps the cabin floor flat and the wheelbase long.</p>
+          </li>
+          <li class="tech__item">
+            <span class="tech__num" aria-hidden="true">02</span>
+            <h3 class="tech__title">Cell-to-Body battery</h3>
+            <p class="tech__text">Cells are bonded straight into the floor, so the pack becomes part of the body. The centre of gravity drops and the shell gets stiffer.</p>
+          </li>
+          <li class="tech__item">
+            <span class="tech__num" aria-hidden="true">03</span>
+            <h3 class="tech__title">DiSus-C adaptive damping</h3>
+            <p class="tech__text">Electronically controlled dampers change their firmness in real time. The body stays flat in fast corners and calm over broken roads.</p>
+          </li>
+        </ol>
+
+      </div>
+    </section>
+
+    <!-- 6. SPECS — target of "Compare specs" -->
+    <section class="section section--alt" id="specs" aria-labelledby="specs-title">
+      <div class="container grid specs" data-reveal>
+
+        <div class="specs__head">
+          <p class="eyebrow">Specs</p>
+          <h2 class="section-title" id="specs-title">Specifications</h2>
+        </div>
+
+        <div class="specs__body">
+          <table class="specs__table">
+            <caption class="visually-hidden">Sea Lion 07 technical specifications</caption>
+            <tbody>
+              <tr><th scope="row">Body type</th><td>Electric mid-size coupé SUV</td></tr>
+              <tr><th scope="row">0–100 km/h</th><td>4.5 s (AWD Performance)</td></tr>
+              <tr><th scope="row">Max power</th><td>390 kW (AWD)</td></tr>
+              <tr><th scope="row">Battery capacity</th><td>up to 82.5 kWh</td></tr>
+              <tr><th scope="row">Range</th><td>up to 482 km (WLTP)</td></tr>
+              <tr><th scope="row">Top speed</th><td>215 km/h</td></tr>
+              <tr><th scope="row">Trunk</th><td>500 L</td></tr>
+            </tbody>
+          </table>
+          <p class="specs__note">Data from public BYD sources; may vary by market and trim.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 7. ORDER — nothing is sent anywhere -->
+    <section class="section" id="order" aria-labelledby="order-title">
+      <div class="container grid order" data-reveal>
+
+        <div class="order__intro">
+          <p class="eyebrow">Order</p>
+          <h2 class="section-title" id="order-title">Reserve your Sea Lion 07</h2>
+          <p class="order__text">Leave your details and pick a trim. A local dealer would get in touch to confirm the price and delivery date.</p>
+        </div>
+
+        <div class="order__panel">
+          <form class="form" id="order-form" novalidate data-order-form>
+
+            <div class="field">
+              <label class="field__label" for="f-name">Name</label>
+              <input class="field__control" id="f-name" name="name" type="text"
+                     autocomplete="name" required aria-describedby="f-name-error">
+              <p class="field__error" id="f-name-error"></p>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="f-email">Email</label>
+              <input class="field__control" id="f-email" name="email" type="email"
+                     autocomplete="email" inputmode="email" required aria-describedby="f-email-error">
+              <p class="field__error" id="f-email-error"></p>
+            </div>
+
+            <div class="form__row">
+              <div class="field">
+                <label class="field__label" for="f-country">Country</label>
+                <div class="field__select">
+                  <select class="field__control" id="f-country" name="country"
+                          autocomplete="country-name" required aria-describedby="f-country-error">
+                    <option value="" selected disabled>Select a country</option>
+                    <option>Australia</option>
+                    <option>Brazil</option>
+                    <option>France</option>
+                    <option>Germany</option>
+                    <option>Mexico</option>
+                    <option>Netherlands</option>
+                    <option>Norway</option>
+                    <option>Spain</option>
+                    <option>Sweden</option>
+                    <option>Thailand</option>
+                    <option>United Kingdom</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <p class="field__error" id="f-country-error"></p>
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="f-trim">Trim</label>
+                <div class="field__select">
+                  <select class="field__control" id="f-trim" name="trim" required aria-describedby="f-trim-error">
+                    <option value="" selected disabled>Select a trim</option>
+                    <option value="rwd">RWD</option>
+                    <option value="awd">AWD Performance</option>
+                  </select>
+                </div>
+                <p class="field__error" id="f-trim-error"></p>
+              </div>
+            </div>
+
+            <label class="checkbox">
+              <input class="checkbox__input" type="checkbox" name="testDrive">
+              <span>Book a test drive</span>
+            </label>
+
+            <button class="btn btn--primary form__submit" type="submit">Send reservation</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__row">
+        <p class="site-footer__brand">SEA LION 07 — concept</p>
+        <nav aria-label="Footer">
+          <ul class="site-footer__nav">
+            <li><a href="#design">Design</a></li>
+            <li><a href="#interior">Interior</a></li>
+            <li><a href="#performance">Performance</a></li>
+            <li><a href="#specs">Specs</a></li>
+            <li><a href="#order">Order</a></li>
+          </ul>
+        </nav>
+        <p class="site-footer__credit">Designed by Ruslan Sargsian</p>
+      </div>
+      <p class="site-footer__legal">Concept project for portfolio. Not affiliated with BYD. All trademarks belong to their owners.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
